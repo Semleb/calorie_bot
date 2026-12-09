@@ -1,0 +1,184 @@
+{
+  "dishes": [
+    {
+      "name": "Овсянка на воде с ягодами",
+      "description": "Тарелка овсяной каши на воде, 300 г, с горстью ягод",
+      "weight_grams": 300,
+      "reference_kcal": 220,
+      "reference_protein": 7.0,
+      "reference_fat": 4.0,
+      "reference_carbs": 39.0
+    },
+    {
+      "name": "Борщ со сметаной",
+      "description": "Тарелка борща с говядиной и ложкой сметаны, 400 г",
+      "weight_grams": 400,
+      "reference_kcal": 250,
+      "reference_protein": 8.0,
+      "reference_fat": 12.0,
+      "reference_carbs": 26.0
+    },
+    {
+      "name": "Гречка с куриной грудкой",
+      "description": "Гречка отварная 200 г и куриная грудка на гриле 150 г",
+      "weight_grams": 350,
+      "reference_kcal": 410,
+      "reference_protein": 35.0,
+      "reference_fat": 8.0,
+      "reference_carbs": 50.0
+    },
+    {
+      "name": "Салат Цезарь с курицей",
+      "description": "Порция салата Цезарь с курицей, сухариками и соусом, 250 г",
+      "weight_grams": 250,
+      "reference_kcal": 330,
+      "reference_protein": 22.0,
+      "reference_fat": 20.0,
+      "reference_carbs": 14.0
+    },
+    {
+      "name": "Омлет из двух яиц с молоком",
+      "description": "Омлет из 2 яиц с молоком и каплей масла, 200 г",
+      "weight_grams": 200,
+      "reference_kcal": 260,
+      "reference_protein": 17.0,
+      "reference_fat": 18.0,
+      "reference_carbs": 4.0
+    },
+    {
+      "name": "Паста карбонара",
+      "description": "Порция пасты карбонара с беконом и пармезаном, 350 г",
+      "weight_grams": 350,
+      "reference_kcal": 620,
+      "reference_protein": 26.0,
+      "reference_fat": 24.0,
+      "reference_carbs": 72.0
+    },
+    {
+      "name": "Плов с говядиной",
+      "description": "Тарелка плова с говядиной и морковью, 400 г",
+      "weight_grams": 400,
+      "reference_kcal": 560,
+      "reference_protein": 24.0,
+      "reference_fat": 18.0,
+      "reference_carbs": 72.0
+    },
+    {
+      "name": "Творог 5% с бананом",
+      "description": "Творог 5% 200 г с одним бананом",
+      "weight_grams": 250,
+      "reference_kcal": 280,
+      "reference_protein": 20.0,
+      "reference_fat": 8.0,
+      "reference_carbs": 32.0
+    },
+    {
+      "name": "Куриный суп с лапшой",
+      "description": "Тарелка куриного супа с домашней лапшой, 350 г",
+      "weight_grams": 350,
+      "reference_kcal": 190,
+      "reference_protein": 14.0,
+      "reference_fat": 6.0,
+      "reference_carbs": 20.0
+    },
+    {
+      "name": "Сэндвич с индейкой и сыром",
+      "description": "Бутерброд из двух ломтиков хлеба с индейкой и сыром, 200 г",
+      "weight_grams": 200,
+      "reference_kcal": 340,
+      "reference_protein": 20.0,
+      "reference_fat": 12.0,
+      "reference_carbs": 36.0
+    },
+    {
+      "name": "Печёная картошка с маслом",
+      "description": "Печёный картофель 250 г с сливочным маслом",
+      "weight_grams": 250,
+      "reference_kcal": 300,
+      "reference_protein": 6.0,
+      "reference_fat": 10.0,
+      "reference_carbs": 46.0
+    },
+    {
+      "name": "Лосось на гриле с овощами",
+      "description": "Стейк лосося на гриле 150 г с овощами гриль 150 г",
+      "weight_grams": 300,
+      "reference_kcal": 420,
+      "reference_protein": 32.0,
+      "reference_fat": 24.0,
+      "reference_carbs": 14.0
+    },
+    {
+      "name": "Блины с творогом",
+      "description": "Три блина с творожной начинкой, 250 г",
+      "weight_grams": 250,
+      "reference_kcal": 430,
+      "reference_protein": 18.0,
+      "reference_fat": 15.0,
+      "reference_carbs": 55.0
+    },
+    {
+      "name": "Рис с овощами и курицей",
+      "description": "Рис 200 г с курицей 100 г и овощами 50 г",
+      "weight_grams": 350,
+      "reference_kcal": 420,
+      "reference_protein": 25.0,
+      "reference_fat": 9.0,
+      "reference_carbs": 56.0
+    },
+    {
+      "name": "Сырники со сметаной",
+      "description": "Три сырника 180 г со сметаной 20 г",
+      "weight_grams": 200,
+      "reference_kcal": 380,
+      "reference_protein": 20.0,
+      "reference_fat": 16.0,
+      "reference_carbs": 38.0
+    },
+    {
+      "name": "Щи из свежей капусты",
+      "description": "Тарелка щей из свежей капусты с говядиной, 350 г",
+      "weight_grams": 350,
+      "reference_kcal": 150,
+      "reference_protein": 7.0,
+      "reference_fat": 6.0,
+      "reference_carbs": 16.0
+    },
+    {
+      "name": "Котлета по-киевски с пюре",
+      "description": "Котлета по-киевски 150 г с картофельным пюре 200 г",
+      "weight_grams": 350,
+      "reference_kcal": 640,
+      "reference_protein": 26.0,
+      "reference_fat": 34.0,
+      "reference_carbs": 56.0
+    },
+    {
+      "name": "Греческий салат",
+      "description": "Порция греческого салата с фетой и оливковым маслом, 250 г",
+      "weight_grams": 250,
+      "reference_kcal": 210,
+      "reference_protein": 6.0,
+      "reference_fat": 16.0,
+      "reference_carbs": 9.0
+    },
+    {
+      "name": "Шаурма с курицей",
+      "description": "Шаурма с курицей, овощами и соусом, 300 г",
+      "weight_grams": 300,
+      "reference_kcal": 550,
+      "reference_protein": 28.0,
+      "reference_fat": 25.0,
+      "reference_carbs": 52.0
+    },
+    {
+      "name": "Яблоко и миндаль",
+      "description": "Одно яблоко 150 г и горсть миндаля 20 г",
+      "weight_grams": 170,
+      "reference_kcal": 220,
+      "reference_protein": 5.0,
+      "reference_fat": 13.0,
+      "reference_carbs": 22.0
+    }
+  ]
+}

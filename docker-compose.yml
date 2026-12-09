@@ -1,0 +1,11 @@
+services:
+  calorie-bot:
+    build: .
+    container_name: calorie-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: sqlite+aiosqlite:////app/data/calorie_bot.db
+    volumes:
+      - ./data:/app/data
